@@ -7,35 +7,40 @@ public class Program //class
 
     private static void Main(string[] args) // entry point
     {
-        //Arithmetic operators 
+        Multiplicationtable multiplicationtable = new Multiplicationtable(); //object
+        multiplicationtable.multiplicationtable(); //method call
 
-
-
-        //CREATE A PLAYER CLASS WITH PROPERTIES FOR NAME(STRING), AGE(INT), AND SCORE(INT)
-        //METHODS: DISPLAY INFO() TO PRINT THE PLAYER'S NAME, AGE, AND SCORE
-        // LEVEL UP() TO INCREASE THE SCORE BY 10 AND PRINT A MESSAGE
-        Player player = new Player(); //create an instance of the Player class
-        player.DisplayInfo(); //call the Displayinfo method to display player's information
-        player.Levelup(); //call the Levelup method to increase the score by 10 and display the message'
+        multiplicationTable(); //method call
     }
 
-    class Player //class
+    public static void multiplicationTable()
+
     {
-        string Name = "Victor";
-                int Age = 21;
-        int Score = 98;
-        public void DisplayInfo() //method
-        {
+        int d = 10; //variable declaration and initialization
+        Console.WriteLine("Multiplication table of 10");
+        Console.WriteLine(d * 1);
+        Console.WriteLine(d * 2);
+        Console.WriteLine(d * 3);
+        Console.WriteLine(d * 4);
+        Console.WriteLine(d * 5);
+        Console.WriteLine(d * 6);//create a student report card that has properties name, subject score and grade
+                                 //create a method that displays the student previous information having the subject to be mathematics, the score 45 and the grade D
+                                 //create a method that displays the student current score in mathematics by increasing the score by 40
+    }
+    class Multiplicationtable
+    //class
+    {
+        int d = 10;
+            public void multiplicationtable()
 
-            Console.WriteLine(Name);
-            Console.WriteLine(Age);
-            Console.WriteLine(Score);
-        }
-        public void Levelup() //method
         {
-            Score += 10; //increase score by 10
-            Console.WriteLine(Name +"Level Up! New Score: " + Score);
-
+            Console.WriteLine("Multiplication table of 10");
+            Console.WriteLine(d * 1);
+            Console.WriteLine(d * 2);
+            Console.WriteLine(d * 3);
+            Console.WriteLine(d * 4);
+            Console.WriteLine(d * 5);
+            Console.WriteLine(d * 6);
         }
     }
 
